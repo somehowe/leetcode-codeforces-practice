@@ -38,6 +38,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0238-product-of-array-except-self](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0300-longest-increasing-subsequence) |
+| [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -222,6 +223,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0139-word-break](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0300-longest-increasing-subsequence) |
+| [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0337-house-robber-iii) |
 | [0416-partition-equal-subset-sum](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0416-partition-equal-subset-sum) |
