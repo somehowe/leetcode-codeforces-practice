@@ -46,6 +46,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0435-non-overlapping-intervals](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0621-task-scheduler](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0621-task-scheduler) |
+| [0658-find-k-closest-elements](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [0735-asteroid-collision](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0875-koko-eating-bananas) |
@@ -63,6 +64,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0162-find-peak-element](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0300-longest-increasing-subsequence](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0300-longest-increasing-subsequence) |
+| [0658-find-k-closest-elements](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [0875-koko-eating-bananas](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -105,6 +107,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0209-minimum-size-subarray-sum](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0567-permutation-in-string) |
+| [0658-find-k-closest-elements](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [1004-max-consecutive-ones-iii](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1004-max-consecutive-ones-iii) |
 ## Sorting
 |  |
@@ -119,6 +122,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0435-non-overlapping-intervals](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0621-task-scheduler](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0621-task-scheduler) |
+| [0658-find-k-closest-elements](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [0767-reorganize-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0767-reorganize-string) |
 ## Quicksort
 |  |
@@ -190,6 +194,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0347-top-k-frequent-elements](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0621-task-scheduler](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0621-task-scheduler) |
+| [0658-find-k-closest-elements](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [0767-reorganize-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0767-reorganize-string) |
 ## Bucket Sort
 |  |
@@ -291,6 +296,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0015-3sum](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0015-3sum) |
 | [0283-move-zeroes](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0567-permutation-in-string) |
+| [0658-find-k-closest-elements](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [0986-interval-list-intersections](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0986-interval-list-intersections) |
 ## Trie
 |  |
