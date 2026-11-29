@@ -1,0 +1,1536 @@
+{
+  "2231A": {
+    "id": 375512694,
+    "contestId": 2231,
+    "creationTimeSeconds": 1779377103,
+    "relativeTimeSeconds": 3003,
+    "problem": {
+      "contestId": 2231,
+      "index": "A",
+      "name": "Construct an Array",
+      "type": "PROGRAMMING",
+      "points": 500.0,
+      "rating": 800,
+      "tags": [
+        "constructive algorithms"
+      ]
+    },
+    "author": {
+      "contestId": 2231,
+      "participantId": 237337984,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 552,
+      "startTimeSeconds": 1779374100
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 4,
+    "timeConsumedMillis": 31,
+    "memoryConsumedBytes": 102400
+  },
+  "2231B": {
+    "id": 375540145,
+    "contestId": 2231,
+    "creationTimeSeconds": 1779380036,
+    "relativeTimeSeconds": 5936,
+    "problem": {
+      "contestId": 2231,
+      "index": "B",
+      "name": "Another Sorting Problem",
+      "type": "PROGRAMMING",
+      "points": 1000.0,
+      "rating": 1100,
+      "tags": [
+        "constructive algorithms"
+      ]
+    },
+    "author": {
+      "contestId": 2231,
+      "participantId": 237337984,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 552,
+      "startTimeSeconds": 1779374100
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 10,
+    "timeConsumedMillis": 62,
+    "memoryConsumedBytes": 0
+  },
+  "2234A": {
+    "id": 377641256,
+    "contestId": 2234,
+    "creationTimeSeconds": 1780844767,
+    "relativeTimeSeconds": 1867,
+    "problem": {
+      "contestId": 2234,
+      "index": "A",
+      "name": "Euclid, Sequence and Two Numbers",
+      "type": "PROGRAMMING",
+      "points": 500.0,
+      "rating": 800,
+      "tags": [
+        "math",
+        "number theory",
+        "sortings"
+      ]
+    },
+    "author": {
+      "contestId": 2234,
+      "participantId": 238428634,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 360,
+      "startTimeSeconds": 1780842900
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 4,
+    "timeConsumedMillis": 31,
+    "memoryConsumedBytes": 0
+  },
+  "2234B": {
+    "id": 377669363,
+    "contestId": 2234,
+    "creationTimeSeconds": 1780847953,
+    "relativeTimeSeconds": 5053,
+    "problem": {
+      "contestId": 2234,
+      "index": "B",
+      "name": "Palindrome, Twelve and Two Terms",
+      "type": "PROGRAMMING",
+      "points": 750.0,
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    "author": {
+      "contestId": 2234,
+      "participantId": 238428634,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 360,
+      "startTimeSeconds": 1780842900
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 4,
+    "timeConsumedMillis": 46,
+    "memoryConsumedBytes": 0
+  },
+  "2234C": {
+    "id": 377685753,
+    "contestId": 2234,
+    "creationTimeSeconds": 1780850994,
+    "relativeTimeSeconds": 8094,
+    "problem": {
+      "contestId": 2234,
+      "index": "C",
+      "name": "Vessels, Heights and Two Versions (Easy Version)",
+      "type": "PROGRAMMING",
+      "points": 1250.0,
+      "rating": 1200,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "greedy",
+        "implementation",
+        "two pointers"
+      ]
+    },
+    "author": {
+      "contestId": 2234,
+      "participantId": 238428634,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 360,
+      "startTimeSeconds": 1780842900
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 20,
+    "timeConsumedMillis": 171,
+    "memoryConsumedBytes": 0
+  },
+  "2240A": {
+    "id": 380402663,
+    "contestId": 2240,
+    "creationTimeSeconds": 1782603447,
+    "relativeTimeSeconds": 147,
+    "problem": {
+      "contestId": 2240,
+      "index": "A",
+      "name": "Another Popcount Problem",
+      "type": "PROGRAMMING",
+      "points": 500.0,
+      "rating": 800,
+      "tags": [
+        "greedy"
+      ]
+    },
+    "author": {
+      "contestId": 2240,
+      "participantId": 239800462,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "VIRTUAL",
+      "ghost": false,
+      "startTimeSeconds": 1782603300
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 4,
+    "timeConsumedMillis": 15,
+    "memoryConsumedBytes": 0
+  },
+  "2238A": {
+    "id": 380484629,
+    "contestId": 2238,
+    "creationTimeSeconds": 1782658984,
+    "relativeTimeSeconds": 1684,
+    "problem": {
+      "contestId": 2238,
+      "index": "A",
+      "name": "Another Puzzle from Papyrus",
+      "type": "PROGRAMMING",
+      "points": 500.0,
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "math",
+        "sortings"
+      ]
+    },
+    "author": {
+      "contestId": 2238,
+      "participantId": 239718397,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 10,
+      "startTimeSeconds": 1782657300
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 4,
+    "timeConsumedMillis": 62,
+    "memoryConsumedBytes": 0
+  },
+  "2238B": {
+    "id": 380528957,
+    "contestId": 2238,
+    "creationTimeSeconds": 1782674872,
+    "relativeTimeSeconds": 2147483647,
+    "problem": {
+      "contestId": 2238,
+      "index": "B",
+      "name": "Crimson Triples",
+      "type": "PROGRAMMING",
+      "points": 750.0,
+      "rating": 900,
+      "tags": [
+        "dp",
+        "math",
+        "number theory"
+      ]
+    },
+    "author": {
+      "contestId": 2238,
+      "participantId": 239857674,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "PRACTICE",
+      "ghost": false,
+      "startTimeSeconds": 1782657300
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 10,
+    "timeConsumedMillis": 31,
+    "memoryConsumedBytes": 0
+  },
+  "2238C": {
+    "id": 380542989,
+    "contestId": 2238,
+    "creationTimeSeconds": 1782700198,
+    "relativeTimeSeconds": 2147483647,
+    "problem": {
+      "contestId": 2238,
+      "index": "C",
+      "name": "Village Guilds",
+      "type": "PROGRAMMING",
+      "points": 1250.0,
+      "rating": 1400,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "trees"
+      ]
+    },
+    "author": {
+      "contestId": 2238,
+      "participantId": 239857674,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "PRACTICE",
+      "ghost": false,
+      "startTimeSeconds": 1782657300
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 20,
+    "timeConsumedMillis": 218,
+    "memoryConsumedBytes": 14540800
+  },
+  "2238D": {
+    "id": 380642540,
+    "contestId": 2238,
+    "creationTimeSeconds": 1782773627,
+    "relativeTimeSeconds": 2147483647,
+    "problem": {
+      "contestId": 2238,
+      "index": "D",
+      "name": "Storming Arasaka",
+      "type": "PROGRAMMING",
+      "points": 1500.0,
+      "rating": 1500,
+      "tags": [
+        "greedy",
+        "math",
+        "number theory"
+      ]
+    },
+    "author": {
+      "contestId": 2238,
+      "participantId": 239857674,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "PRACTICE",
+      "ghost": false,
+      "startTimeSeconds": 1782657300
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 30,
+    "timeConsumedMillis": 62,
+    "memoryConsumedBytes": 0
+  },
+  "2241A": {
+    "id": 380850738,
+    "contestId": 2241,
+    "creationTimeSeconds": 1782854296,
+    "relativeTimeSeconds": 796,
+    "problem": {
+      "contestId": 2241,
+      "index": "A",
+      "name": "Divide and Conquer",
+      "type": "PROGRAMMING",
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "math",
+        "number theory"
+      ]
+    },
+    "author": {
+      "contestId": 2241,
+      "participantId": 240024206,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "VIRTUAL",
+      "ghost": false,
+      "startTimeSeconds": 1782853500
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 2,
+    "timeConsumedMillis": 46,
+    "memoryConsumedBytes": 0
+  },
+  "2241B": {
+    "id": 380852395,
+    "contestId": 2241,
+    "creationTimeSeconds": 1782857436,
+    "relativeTimeSeconds": 3936,
+    "problem": {
+      "contestId": 2241,
+      "index": "B",
+      "name": "Good times Good times",
+      "type": "PROGRAMMING",
+      "rating": 1100,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "math"
+      ]
+    },
+    "author": {
+      "contestId": 2241,
+      "participantId": 240024206,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "VIRTUAL",
+      "ghost": false,
+      "startTimeSeconds": 1782853500
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 22,
+    "timeConsumedMillis": 46,
+    "memoryConsumedBytes": 102400
+  },
+  "2241C": {
+    "id": 380854185,
+    "contestId": 2241,
+    "creationTimeSeconds": 1782861415,
+    "relativeTimeSeconds": 7915,
+    "problem": {
+      "contestId": 2241,
+      "index": "C",
+      "name": "RemovevomeR",
+      "type": "PROGRAMMING",
+      "rating": 1000,
+      "tags": [
+        "greedy"
+      ]
+    },
+    "author": {
+      "contestId": 2241,
+      "participantId": 240024206,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "VIRTUAL",
+      "ghost": false,
+      "startTimeSeconds": 1782853500
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 4,
+    "timeConsumedMillis": 15,
+    "memoryConsumedBytes": 0
+  },
+  "2246A": {
+    "id": 382246296,
+    "contestId": 2246,
+    "creationTimeSeconds": 1783867791,
+    "relativeTimeSeconds": 891,
+    "problem": {
+      "contestId": 2246,
+      "index": "A",
+      "name": "farmpiggie and Subset Sum",
+      "type": "PROGRAMMING",
+      "points": 500.0,
+      "rating": 800,
+      "tags": [
+        "constructive algorithms"
+      ]
+    },
+    "author": {
+      "contestId": 2246,
+      "participantId": 240918372,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 26,
+      "startTimeSeconds": 1783866900
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 2,
+    "timeConsumedMillis": 15,
+    "memoryConsumedBytes": 0
+  },
+  "2246B": {
+    "id": 382297327,
+    "contestId": 2246,
+    "creationTimeSeconds": 1783874804,
+    "relativeTimeSeconds": 7904,
+    "problem": {
+      "contestId": 2246,
+      "index": "B",
+      "name": "ezraft and Array",
+      "type": "PROGRAMMING",
+      "points": 750.0,
+      "rating": 900,
+      "tags": [
+        "constructive algorithms",
+        "number theory"
+      ]
+    },
+    "author": {
+      "contestId": 2246,
+      "participantId": 240918372,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 26,
+      "startTimeSeconds": 1783866900
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 2,
+    "timeConsumedMillis": 46,
+    "memoryConsumedBytes": 0
+  },
+  "2246C": {
+    "id": 382331774,
+    "contestId": 2246,
+    "creationTimeSeconds": 1783904215,
+    "relativeTimeSeconds": 2147483647,
+    "problem": {
+      "contestId": 2246,
+      "index": "C",
+      "name": "0mar and Alternating Sums",
+      "type": "PROGRAMMING",
+      "points": 1500.0,
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "math"
+      ]
+    },
+    "author": {
+      "contestId": 2246,
+      "participantId": 241020946,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "PRACTICE",
+      "ghost": false,
+      "startTimeSeconds": 1783866900
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 20,
+    "timeConsumedMillis": 78,
+    "memoryConsumedBytes": 0
+  },
+  "2247A": {
+    "id": 383318879,
+    "contestId": 2247,
+    "creationTimeSeconds": 1784386293,
+    "relativeTimeSeconds": 993,
+    "problem": {
+      "contestId": 2247,
+      "index": "A",
+      "name": "Zero Sum",
+      "type": "PROGRAMMING",
+      "points": 500.0,
+      "rating": 800,
+      "tags": [
+        "constructive algorithms",
+        "dp",
+        "number theory"
+      ]
+    },
+    "author": {
+      "contestId": 2247,
+      "participantId": 242029699,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 183,
+      "startTimeSeconds": 1784385300
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 3,
+    "timeConsumedMillis": 46,
+    "memoryConsumedBytes": 0
+  },
+  "2247C": {
+    "id": 383364753,
+    "contestId": 2247,
+    "creationTimeSeconds": 1784391344,
+    "relativeTimeSeconds": 6044,
+    "problem": {
+      "contestId": 2247,
+      "index": "C",
+      "name": "Inversion of a Subsequence",
+      "type": "PROGRAMMING",
+      "points": 1250.0,
+      "rating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ]
+    },
+    "author": {
+      "contestId": 2247,
+      "participantId": 242029699,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 183,
+      "startTimeSeconds": 1784385300
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 8,
+    "timeConsumedMillis": 218,
+    "memoryConsumedBytes": 102400
+  },
+  "2256A": {
+    "id": 386357566,
+    "contestId": 2256,
+    "creationTimeSeconds": 1786288078,
+    "relativeTimeSeconds": 1978,
+    "problem": {
+      "contestId": 2256,
+      "index": "A",
+      "name": "Three Numbers on the Blackboard",
+      "type": "PROGRAMMING",
+      "points": 500.0,
+      "rating": 800,
+      "tags": [
+        "math",
+        "sortings"
+      ]
+    },
+    "author": {
+      "contestId": 2256,
+      "participantId": 244247235,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 562,
+      "startTimeSeconds": 1786286100
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 4,
+    "timeConsumedMillis": 31,
+    "memoryConsumedBytes": 102400
+  },
+  "2256B": {
+    "id": 386385016,
+    "contestId": 2256,
+    "creationTimeSeconds": 1786291988,
+    "relativeTimeSeconds": 5888,
+    "problem": {
+      "contestId": 2256,
+      "index": "B",
+      "name": "Domino Tiles",
+      "type": "PROGRAMMING",
+      "points": 1000.0,
+      "rating": 1000,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    "author": {
+      "contestId": 2256,
+      "participantId": 244247235,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 562,
+      "startTimeSeconds": 1786286100
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 9,
+    "timeConsumedMillis": 46,
+    "memoryConsumedBytes": 0
+  },
+  "2256C": {
+    "id": 386398969,
+    "contestId": 2256,
+    "creationTimeSeconds": 1786295012,
+    "relativeTimeSeconds": 8912,
+    "problem": {
+      "contestId": 2256,
+      "index": "C",
+      "name": "Hot Potatoes at the Fairy Warehouse",
+      "type": "PROGRAMMING",
+      "points": 1500.0,
+      "rating": 1200,
+      "tags": [
+        "brute force",
+        "games"
+      ]
+    },
+    "author": {
+      "contestId": 2256,
+      "participantId": 244247235,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 562,
+      "startTimeSeconds": 1786286100
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 12,
+    "timeConsumedMillis": 62,
+    "memoryConsumedBytes": 0
+  },
+  "2259A": {
+    "id": 389479929,
+    "contestId": 2259,
+    "creationTimeSeconds": 1788620067,
+    "relativeTimeSeconds": 567,
+    "problem": {
+      "contestId": 2259,
+      "index": "A",
+      "name": "Moo Language School",
+      "type": "PROGRAMMING",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    "author": {
+      "contestId": 2259,
+      "participantId": 245946225,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "startTimeSeconds": 1788619500
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 2,
+    "timeConsumedMillis": 31,
+    "memoryConsumedBytes": 0
+  },
+  "2259B": {
+    "id": 389500301,
+    "contestId": 2259,
+    "creationTimeSeconds": 1788621004,
+    "relativeTimeSeconds": 1504,
+    "problem": {
+      "contestId": 2259,
+      "index": "B",
+      "name": "Minus Two",
+      "type": "PROGRAMMING",
+      "rating": 800,
+      "tags": [
+        "math",
+        "number theory"
+      ]
+    },
+    "author": {
+      "contestId": 2259,
+      "participantId": 245946225,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "startTimeSeconds": 1788619500
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 7,
+    "timeConsumedMillis": 62,
+    "memoryConsumedBytes": 0
+  },
+  "2259C": {
+    "id": 389519008,
+    "contestId": 2259,
+    "creationTimeSeconds": 1788622090,
+    "relativeTimeSeconds": 2590,
+    "problem": {
+      "contestId": 2259,
+      "index": "C",
+      "name": "101",
+      "type": "PROGRAMMING",
+      "rating": 1000,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    "author": {
+      "contestId": 2259,
+      "participantId": 245946225,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "startTimeSeconds": 1788619500
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 8,
+    "timeConsumedMillis": 78,
+    "memoryConsumedBytes": 0
+  },
+  "2259D": {
+    "id": 389546610,
+    "contestId": 2259,
+    "creationTimeSeconds": 1788624290,
+    "relativeTimeSeconds": 4790,
+    "problem": {
+      "contestId": 2259,
+      "index": "D",
+      "name": "MEX Multiset",
+      "type": "PROGRAMMING",
+      "rating": 1200,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    "author": {
+      "contestId": 2259,
+      "participantId": 245946225,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "startTimeSeconds": 1788619500
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 26,
+    "timeConsumedMillis": 93,
+    "memoryConsumedBytes": 102400
+  },
+  "2259E": {
+    "id": 389662466,
+    "contestId": 2259,
+    "creationTimeSeconds": 1788705829,
+    "relativeTimeSeconds": 2147483647,
+    "problem": {
+      "contestId": 2259,
+      "index": "E",
+      "name": "Treasure Map Destruction (Constructive Version)",
+      "type": "PROGRAMMING",
+      "rating": 1500,
+      "tags": [
+        "2-sat",
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    "author": {
+      "contestId": 2259,
+      "participantId": 246051640,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "PRACTICE",
+      "ghost": false,
+      "startTimeSeconds": 1788619500
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 19,
+    "timeConsumedMillis": 78,
+    "memoryConsumedBytes": 1024000
+  },
+  "2259H": {
+    "id": 389686691,
+    "contestId": 2259,
+    "creationTimeSeconds": 1788721330,
+    "relativeTimeSeconds": 2147483647,
+    "problem": {
+      "contestId": 2259,
+      "index": "H",
+      "name": "Treasure Map Destruction (Counting Version)",
+      "type": "PROGRAMMING",
+      "rating": 2200,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "graphs",
+        "math"
+      ]
+    },
+    "author": {
+      "contestId": 2259,
+      "participantId": 246051640,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "PRACTICE",
+      "ghost": false,
+      "startTimeSeconds": 1788619500
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 24,
+    "timeConsumedMillis": 62,
+    "memoryConsumedBytes": 2048000
+  },
+  "2260A": {
+    "id": 389894580,
+    "contestId": 2260,
+    "creationTimeSeconds": 1788878847,
+    "relativeTimeSeconds": 747,
+    "problem": {
+      "contestId": 2260,
+      "index": "A",
+      "name": "Monocarp's Contest",
+      "type": "PROGRAMMING",
+      "rating": 800,
+      "tags": [
+        "implementation"
+      ]
+    },
+    "author": {
+      "contestId": 2260,
+      "participantId": 245946232,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "startTimeSeconds": 1788878100
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 3,
+    "timeConsumedMillis": 46,
+    "memoryConsumedBytes": 0
+  },
+  "2260B": {
+    "id": 389908932,
+    "contestId": 2260,
+    "creationTimeSeconds": 1788880131,
+    "relativeTimeSeconds": 2031,
+    "problem": {
+      "contestId": 2260,
+      "index": "B",
+      "name": "Monocarp and Projects",
+      "type": "PROGRAMMING",
+      "rating": 900,
+      "tags": [
+        "brute force",
+        "math",
+        "number theory"
+      ]
+    },
+    "author": {
+      "contestId": 2260,
+      "participantId": 245946232,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "startTimeSeconds": 1788878100
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 10,
+    "timeConsumedMillis": 46,
+    "memoryConsumedBytes": 102400
+  },
+  "2260C": {
+    "id": 390416764,
+    "contestId": 2260,
+    "creationTimeSeconds": 1789220932,
+    "relativeTimeSeconds": 2147483647,
+    "problem": {
+      "contestId": 2260,
+      "index": "C",
+      "name": "Maximize XOR, Minimize Operations",
+      "type": "PROGRAMMING",
+      "rating": 1300,
+      "tags": [
+        "bitmasks",
+        "greedy"
+      ]
+    },
+    "author": {
+      "contestId": 2260,
+      "participantId": 246249632,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "PRACTICE",
+      "ghost": false,
+      "startTimeSeconds": 1788878100
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 12,
+    "timeConsumedMillis": 31,
+    "memoryConsumedBytes": 102400
+  },
+  "2263A": {
+    "id": 390425489,
+    "contestId": 2263,
+    "creationTimeSeconds": 1789224066,
+    "relativeTimeSeconds": 366,
+    "problem": {
+      "contestId": 2263,
+      "index": "A",
+      "name": "Min Max Game",
+      "type": "PROGRAMMING",
+      "points": 500.0,
+      "rating": 800,
+      "tags": [
+        "games"
+      ]
+    },
+    "author": {
+      "contestId": 2263,
+      "participantId": 246235919,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 465,
+      "startTimeSeconds": 1789223700
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 4,
+    "timeConsumedMillis": 31,
+    "memoryConsumedBytes": 102400
+  },
+  "2263B": {
+    "id": 390459071,
+    "contestId": 2263,
+    "creationTimeSeconds": 1789227785,
+    "relativeTimeSeconds": 4085,
+    "problem": {
+      "contestId": 2263,
+      "index": "B",
+      "name": "Min Matrices",
+      "type": "PROGRAMMING",
+      "points": 1000.0,
+      "rating": 900,
+      "tags": [
+        "constructive algorithms"
+      ]
+    },
+    "author": {
+      "contestId": 2263,
+      "participantId": 246235919,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 465,
+      "startTimeSeconds": 1789223700
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 10,
+    "timeConsumedMillis": 78,
+    "memoryConsumedBytes": 512000
+  },
+  "2260D": {
+    "id": 390464942,
+    "contestId": 2260,
+    "creationTimeSeconds": 1789228797,
+    "relativeTimeSeconds": 2147483647,
+    "problem": {
+      "contestId": 2260,
+      "index": "D",
+      "name": "Signs of Prefix Sums",
+      "type": "PROGRAMMING",
+      "rating": 1700,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "implementation"
+      ]
+    },
+    "author": {
+      "contestId": 2260,
+      "participantId": 246249632,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "PRACTICE",
+      "ghost": false,
+      "startTimeSeconds": 1788878100
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 15,
+    "timeConsumedMillis": 31,
+    "memoryConsumedBytes": 102400
+  },
+  "2263C1": {
+    "id": 390482514,
+    "contestId": 2263,
+    "creationTimeSeconds": 1789233194,
+    "relativeTimeSeconds": 9494,
+    "problem": {
+      "contestId": 2263,
+      "index": "C1",
+      "name": "Floor of MEX (Easy Version)",
+      "type": "PROGRAMMING",
+      "points": 750.0,
+      "rating": 1200,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    "author": {
+      "contestId": 2263,
+      "participantId": 246235919,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 465,
+      "startTimeSeconds": 1789223700
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 14,
+    "timeConsumedMillis": 62,
+    "memoryConsumedBytes": 102400
+  },
+  "2264A": {
+    "id": 390611029,
+    "contestId": 2264,
+    "creationTimeSeconds": 1789319463,
+    "relativeTimeSeconds": 363,
+    "problem": {
+      "contestId": 2264,
+      "index": "A",
+      "name": "Rumb Needs a Hand",
+      "type": "PROGRAMMING",
+      "points": 500.0,
+      "rating": 800,
+      "tags": [
+        "implementation",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    "author": {
+      "contestId": 2264,
+      "participantId": 246315428,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 250,
+      "startTimeSeconds": 1789319100
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 4,
+    "timeConsumedMillis": 31,
+    "memoryConsumedBytes": 0
+  },
+  "2264C": {
+    "id": 390648066,
+    "contestId": 2264,
+    "creationTimeSeconds": 1789325565,
+    "relativeTimeSeconds": 6465,
+    "problem": {
+      "contestId": 2264,
+      "index": "C",
+      "name": "Madamant's Skating Dynasty",
+      "type": "PROGRAMMING",
+      "points": 1500.0,
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "math",
+        "sortings"
+      ]
+    },
+    "author": {
+      "contestId": 2264,
+      "participantId": 246315428,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 250,
+      "startTimeSeconds": 1789319100
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 14,
+    "timeConsumedMillis": 93,
+    "memoryConsumedBytes": 102400
+  },
+  "2264B": {
+    "id": 390650857,
+    "contestId": 2264,
+    "creationTimeSeconds": 1789326181,
+    "relativeTimeSeconds": 7080,
+    "problem": {
+      "contestId": 2264,
+      "index": "B",
+      "name": "Knife's Pill Farm",
+      "type": "PROGRAMMING",
+      "points": 1250.0,
+      "rating": 1000,
+      "tags": [
+        "data structures",
+        "greedy",
+        "math"
+      ]
+    },
+    "author": {
+      "contestId": 2264,
+      "participantId": 246315428,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "room": 250,
+      "startTimeSeconds": 1789319100
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 10,
+    "timeConsumedMillis": 62,
+    "memoryConsumedBytes": 0
+  },
+  "2266A": {
+    "id": 391494094,
+    "contestId": 2266,
+    "creationTimeSeconds": 1790004512,
+    "relativeTimeSeconds": 3212,
+    "problem": {
+      "contestId": 2266,
+      "index": "A",
+      "name": "Good Contest",
+      "type": "PROGRAMMING",
+      "rating": 800,
+      "tags": [
+        "greedy"
+      ]
+    },
+    "author": {
+      "contestId": 2266,
+      "participantId": 246981441,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "startTimeSeconds": 1790001300
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 2,
+    "timeConsumedMillis": 15,
+    "memoryConsumedBytes": 0
+  },
+  "2266B": {
+    "id": 391500601,
+    "contestId": 2266,
+    "creationTimeSeconds": 1790005123,
+    "relativeTimeSeconds": 3823,
+    "problem": {
+      "contestId": 2266,
+      "index": "B",
+      "name": "Three Piles",
+      "type": "PROGRAMMING",
+      "rating": 800,
+      "tags": [
+        "games",
+        "greedy",
+        "math"
+      ]
+    },
+    "author": {
+      "contestId": 2266,
+      "participantId": 246981441,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "startTimeSeconds": 1790001300
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 3,
+    "timeConsumedMillis": 62,
+    "memoryConsumedBytes": 0
+  },
+  "2266C": {
+    "id": 391524854,
+    "contestId": 2266,
+    "creationTimeSeconds": 1790008200,
+    "relativeTimeSeconds": 6900,
+    "problem": {
+      "contestId": 2266,
+      "index": "C",
+      "name": "AND, OR, Sort!",
+      "type": "PROGRAMMING",
+      "rating": 1000,
+      "tags": [
+        "greedy",
+        "strings"
+      ]
+    },
+    "author": {
+      "contestId": 2266,
+      "participantId": 246981441,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "startTimeSeconds": 1790001300
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 9,
+    "timeConsumedMillis": 62,
+    "memoryConsumedBytes": 0
+  },
+  "2266E": {
+    "id": 391530638,
+    "contestId": 2266,
+    "creationTimeSeconds": 1790009196,
+    "relativeTimeSeconds": 7896,
+    "problem": {
+      "contestId": 2266,
+      "index": "E",
+      "name": "Prime Destruction",
+      "type": "PROGRAMMING",
+      "rating": 1400,
+      "tags": [
+        "brute force",
+        "dp",
+        "math",
+        "number theory"
+      ]
+    },
+    "author": {
+      "contestId": 2266,
+      "participantId": 246981441,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "startTimeSeconds": 1790001300
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 34,
+    "timeConsumedMillis": 93,
+    "memoryConsumedBytes": 0
+  },
+  "2266D": {
+    "id": 391536019,
+    "contestId": 2266,
+    "creationTimeSeconds": 1790010151,
+    "relativeTimeSeconds": 8851,
+    "problem": {
+      "contestId": 2266,
+      "index": "D",
+      "name": "Falling Concrete",
+      "type": "PROGRAMMING",
+      "rating": 1400,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "math",
+        "sortings"
+      ]
+    },
+    "author": {
+      "contestId": 2266,
+      "participantId": 246981441,
+      "members": [
+        {
+          "handle": "Mr-Methodical"
+        }
+      ],
+      "participantType": "CONTESTANT",
+      "ghost": false,
+      "startTimeSeconds": 1790001300
+    },
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+    "verdict": "OK",
+    "testset": "TESTS",
+    "passedTestCount": 37,
+    "timeConsumedMillis": 359,
+    "memoryConsumedBytes": 0
+  }
+}

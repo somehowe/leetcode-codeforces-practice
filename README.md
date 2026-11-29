@@ -1,3 +1,9 @@
+# LeetCode, Codeforces and programming practice
+
+[Recovered practice index](docs/practice-import/README.md) · [Codeforces](codeforces/) · [CSES](cses/) · [Waterloo](waterloo/) · [AtCoder](atcoder/) · [Algorithm exercises](practice/)
+
+Includes 42 independently verified Codeforces solves, original local LeetCode/NeetCode variants, CSES practice and contest archives. Dates and acceptance evidence are documented per file; unfinished attempts are labeled. Existing LeetHub entries continue below.
+
 
 
 <!---LeetCode Topics Start-->
