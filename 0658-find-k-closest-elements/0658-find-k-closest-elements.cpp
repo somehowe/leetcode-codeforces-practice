@@ -1,15 +1,15 @@
 class Solution {
 public:
     vector<int> findClosestElements(vector<int>& arr, int k, int x) {
-        // will map distance to the nubmer
-        priority_queue<pair<int, int>, vector<pair<int, int>>, greater<pair<int, int>>> min_heap;
-        for (int i : arr) min_heap.push({abs(x - i), i});
-        vector<int> output(k);
-        for (int i = 0; i < k; ++i) {
-            output[i] = min_heap.top().second;
-            min_heap.pop();
+        int left = 0;
+        int right = arr.size() - 1;
+        while (right - left + 1 > k) {
+            if (abs(arr[left] - x) <= abs(arr[right] - x)) {
+                --right;
+            } else {
+                ++left;
+            }
         }
-        sort(output.begin(), output.end());
-        return output;
+        return vector<int>(arr.begin() + left, arr.begin() + right + 1);
     }
 };
