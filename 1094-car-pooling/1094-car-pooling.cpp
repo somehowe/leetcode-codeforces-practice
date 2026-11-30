@@ -7,8 +7,8 @@ public:
             diff[trip[2]] -= trip[0];
         }
         int onboarding = 0;
-        for (int d : diff) {
-            onboarding += d; 
+        for (int delta : diff) {
+            onboarding += delta; 
             if (onboarding > capacity) return false;
         }
         return true;
