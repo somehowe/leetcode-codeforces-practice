@@ -1,21 +1,16 @@
 class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {
-        // this is just sliding window
-        // a window that becomes large, can become valid later so greedy doesn't work here
-        // we could have a window size 1, then 2, then up to nums.size() and check that sum
+        unordered_map<int, int> freq; // how many times a number occured
+        freq[0] = 1;
+        int sum = 0;
         int cnt = 0;
-        // iterate through all possible window sizes
-        for (int i = 1; i <= nums.size(); i += 2) {
-            int total = accumulate(nums.begin(), nums.begin() + i, 0);
-            for (int j = i; j < nums.size(); ++j) {
-                if (total == k) ++cnt;
-                total += nums[j];
-                // this is the interval of i + 1
-                if (total == k) ++cnt;
-                total -= nums[j - i];
+        for (int i = 0; i < nums.size(); ++i) {
+            sum += nums[i];
+            if (freq.contains(sum - k)) {
+                cnt += freq[sum - k];
             }
-            if (total == k) ++cnt;
+            ++freq[sum];
         }
         return cnt;
     }
