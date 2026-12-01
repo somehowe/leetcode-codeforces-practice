@@ -59,6 +59,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [1091-shortest-path-in-binary-matrix](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1094-car-pooling](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1094-car-pooling) |
 | [1480-running-sum-of-1d-array](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1672-richest-customer-wealth) |
 ## Binary Search
 |  |
 | ------- |
@@ -280,6 +281,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0417-pacific-atlantic-water-flow](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0417-pacific-atlantic-water-flow) |
 | [0994-rotting-oranges](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1672-richest-customer-wealth](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1672-richest-customer-wealth) |
 ## Knapsack Problem
 |  |
 | ------- |
