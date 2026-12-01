@@ -58,6 +58,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1094-car-pooling](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1094-car-pooling) |
+| [1207-unique-number-of-occurrences](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1207-unique-number-of-occurrences) |
 | [1480-running-sum-of-1d-array](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1672-richest-customer-wealth) |
 ## Binary Search
@@ -89,6 +90,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0567-permutation-in-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0767-reorganize-string) |
+| [1207-unique-number-of-occurrences](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1207-unique-number-of-occurrences) |
 ## String
 |  |
 | ------- |
