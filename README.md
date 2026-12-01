@@ -98,6 +98,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0131-palindrome-partitioning](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0242-valid-anagram) |
+| [0412-fizz-buzz](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0678-valid-parenthesis-string) |
@@ -350,6 +351,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0009-palindrome-number) |
+| [0412-fizz-buzz](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0412-fizz-buzz) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -358,6 +360,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0735-asteroid-collision) |
 | [1094-car-pooling](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1094-car-pooling) |
 ## Sweep Line
