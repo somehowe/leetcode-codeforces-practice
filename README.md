@@ -58,6 +58,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1094-car-pooling](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1094-car-pooling) |
+| [1480-running-sum-of-1d-array](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1480-running-sum-of-1d-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -261,6 +262,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0560-subarray-sum-equals-k](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1094-car-pooling](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1094-car-pooling) |
+| [1480-running-sum-of-1d-array](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1480-running-sum-of-1d-array) |
 ## Union-Find
 |  |
 | ------- |
