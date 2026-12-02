@@ -63,6 +63,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [1480-running-sum-of-1d-array](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1480-running-sum-of-1d-array) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1672-richest-customer-wealth) |
+| [1920-build-array-from-permutation](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1920-build-array-from-permutation) |
 ## Binary Search
 |  |
 | ------- |
@@ -372,6 +373,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0682-baseball-game](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0735-asteroid-collision) |
 | [1094-car-pooling](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1094-car-pooling) |
+| [1920-build-array-from-permutation](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1920-build-array-from-permutation) |
 ## Sweep Line
 |  |
 | ------- |
