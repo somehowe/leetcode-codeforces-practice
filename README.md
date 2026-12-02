@@ -64,6 +64,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1920-build-array-from-permutation) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Mr-Methodical/leetcode-practice/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Binary Search
 |  |
 | ------- |
@@ -94,6 +95,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0621-task-scheduler](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0767-reorganize-string) |
 | [1207-unique-number-of-occurrences](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1207-unique-number-of-occurrences) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Mr-Methodical/leetcode-practice/tree/master/2215-find-the-difference-of-two-arrays) |
 ## String
 |  |
 | ------- |
