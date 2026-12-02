@@ -401,4 +401,16 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0785-is-graph-bipartite) |
+## Design
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0933-number-of-recent-calls) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
