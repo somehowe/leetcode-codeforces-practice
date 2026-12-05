@@ -175,6 +175,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0337-house-robber-iii](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0337-house-robber-iii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0417-pacific-atlantic-water-flow) |
 | [0785-is-graph-bipartite](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0802-find-eventual-safe-states) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -186,6 +187,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0322-coin-change](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0417-pacific-atlantic-water-flow) |
 | [0785-is-graph-bipartite](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -360,6 +362,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | ------- |
 | [0133-clone-graph](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0133-clone-graph) |
 | [0785-is-graph-bipartite](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0785-is-graph-bipartite) |
+| [0802-find-eventual-safe-states](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0802-find-eventual-safe-states) |
 ## 0-1 Knapsack
 |  |
 | ------- |
@@ -427,4 +430,16 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 |  |
 | ------- |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
+## Topological Sort
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0802-find-eventual-safe-states) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
