@@ -52,6 +52,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0682-baseball-game](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0739-daily-temperatures) |
+| [0860-lemonade-change](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0875-koko-eating-bananas) |
 | [0986-interval-list-intersections](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0986-interval-list-intersections) |
 | [0994-rotting-oranges](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0994-rotting-oranges) |
@@ -275,6 +276,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0621-task-scheduler](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0621-task-scheduler) |
 | [0678-valid-parenthesis-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0767-reorganize-string) |
+| [0860-lemonade-change](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0860-lemonade-change) |
 ## Prefix Sum
 |  |
 | ------- |
