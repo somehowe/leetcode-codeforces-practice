@@ -378,6 +378,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | ------- |
 | [0009-palindrome-number](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0412-fizz-buzz) |
+| [2235-add-two-integers](https://github.com/Mr-Methodical/leetcode-practice/tree/master/2235-add-two-integers) |
 ## Bracket Sequences
 |  |
 | ------- |
