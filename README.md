@@ -61,6 +61,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [1091-shortest-path-in-binary-matrix](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1094-car-pooling](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1094-car-pooling) |
 | [1207-unique-number-of-occurrences](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1207-unique-number-of-occurrences) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1480-running-sum-of-1d-array](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1480-running-sum-of-1d-array) |
@@ -82,6 +83,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0875-koko-eating-bananas](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## Hash Table
