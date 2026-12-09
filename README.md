@@ -103,6 +103,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0621-task-scheduler](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0767-reorganize-string) |
 | [1207-unique-number-of-occurrences](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1207-unique-number-of-occurrences) |
+| [1396-design-underground-system](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1396-design-underground-system) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Mr-Methodical/leetcode-practice/tree/master/2215-find-the-difference-of-two-arrays) |
 ## String
 |  |
@@ -122,6 +123,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1143-longest-common-subsequence) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1396-design-underground-system](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1396-design-underground-system) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 ## Sliding Window
 |  |
@@ -418,6 +420,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0933-number-of-recent-calls) |
+| [1396-design-underground-system](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1396-design-underground-system) |
 ## Queue
 |  |
 | ------- |
