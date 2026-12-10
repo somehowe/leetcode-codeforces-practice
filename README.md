@@ -229,6 +229,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [1094-car-pooling](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1094-car-pooling) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
+| [1845-seat-reservation-manager](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1845-seat-reservation-manager) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -421,6 +422,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0933-number-of-recent-calls) |
 | [1396-design-underground-system](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1396-design-underground-system) |
+| [1845-seat-reservation-manager](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1845-seat-reservation-manager) |
 ## Queue
 |  |
 | ------- |
