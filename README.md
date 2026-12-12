@@ -49,6 +49,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0560-subarray-sum-equals-k](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0621-task-scheduler) |
 | [0658-find-k-closest-elements](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0658-find-k-closest-elements) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0682-baseball-game](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0739-daily-temperatures) |
@@ -261,6 +262,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0337-house-robber-iii](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0337-house-robber-iii) |
 | [0416-partition-equal-subset-sum](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0435-non-overlapping-intervals) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0678-valid-parenthesis-string) |
 | [1143-longest-common-subsequence](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1143-longest-common-subsequence) |
 ## Backtracking
@@ -364,6 +366,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0300-longest-increasing-subsequence) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0673-number-of-longest-increasing-subsequence) |
 ## Graph Theory
 |  |
 | ------- |
@@ -452,4 +455,12 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0802-find-eventual-safe-states) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Segment Tree
+|  |
+| ------- |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0673-number-of-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
