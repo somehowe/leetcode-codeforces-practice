@@ -63,6 +63,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [1094-car-pooling](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1094-car-pooling) |
 | [1207-unique-number-of-occurrences](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1207-unique-number-of-occurrences) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1288-remove-covered-intervals](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1288-remove-covered-intervals) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1480-running-sum-of-1d-array](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1480-running-sum-of-1d-array) |
@@ -152,6 +153,7 @@ Includes 42 independently verified Codeforces solves, original local LeetCode/Ne
 | [0658-find-k-closest-elements](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [0767-reorganize-string](https://github.com/Mr-Methodical/leetcode-practice/tree/master/0767-reorganize-string) |
 | [1094-car-pooling](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1094-car-pooling) |
+| [1288-remove-covered-intervals](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1288-remove-covered-intervals) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Mr-Methodical/leetcode-practice/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Quicksort
 |  |
